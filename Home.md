@@ -1,2 +1,2 @@
 ``Welcome to the RaspberryPiBrew wiki!
-![](https://plot.ly/~johnodonovan/133.embed?width=800&height=600)
+![](https://www.dropbox.com/s/bw5pkd5o8qe73zg/IMG_0466.PNG?dl=0)
