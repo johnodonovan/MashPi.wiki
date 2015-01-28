@@ -4,9 +4,8 @@
 
 
 ***
-
+# Ipad View:
 [[images/temp-plot.png]]
 
 ***
-
 [[images/logo-mashpi.png]]
