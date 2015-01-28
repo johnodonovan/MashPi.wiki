@@ -1,12 +1,12 @@
 ``Welcome to the RaspberryPiBrew wiki!
 
-[[imgages/splash.png]]
+[[images/splash.png]]
 
 
 ***
 
-[[imgages/temp-plot.png]]
+[[images/temp-plot.png]]
 
 ***
 
-[[imgages/logo-mashpi.png]]
+[[images/logo-mashpi.png]]
