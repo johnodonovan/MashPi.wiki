@@ -11,7 +11,7 @@
 [[images/logo-mashpi.png]]
 
 ***
-[[images/breadboard.PNG]]
+[[images/breadboard.png]]
 
 ***
-[[images/rpi.PNG]]
+[[images/rpi.png]]
