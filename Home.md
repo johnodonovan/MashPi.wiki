@@ -9,3 +9,9 @@
 
 ***
 [[images/logo-mashpi.png]]
+
+***
+[[images/breadboard.PNG]]
+
+***
+[[images/rpi.PNG]]
